@@ -1,0 +1,152 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #96d0d8;
+    color: #333;
+}
+
+nav {
+    background-color: #96d0d8;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    align-items: center;
+}
+
+nav .logo {
+    font-size: 1.5rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+    gap: 40px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #00bcd4;
+}
+header {
+    text-align: center;
+    padding: 3rem 1rem;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    color: white;
+}
+
+section {
+    padding: 2rem;
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    margin-top: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+section a {
+    color: #007acc;
+    text-decoration: none;
+}
+
+section a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #222;
+    color: white;
+    margin-top: 3rem;
+}
+
+/*Mobil Uyum */
+@media (max-width:768px) {
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+}
+
+/* Tema butonu*/
+#theme-toggle {
+    background: none;
+    border: 1px solid #fff;
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: white;
+    margin: 0;
+    padding: 0.35rem 0.6rem;
+    border-radius: 999px;
+}
+
+/*Gece modu */
+.dark-mode {
+    background-color: #121212;
+    color: #f1f1f1;
+}
+
+.dark-mode nav {
+    background-color: #000;
+}
+
+.dark-mode section {
+    background-color: #1e1e1e;
+    color: #f1f1f1;
+}
+
+.hidden {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease-out;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#project {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.project {
+    margin: 20px 0;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.project:hover {
+    transform: scale(1.05);
+}
+
+#contacts {
+    padding: 60px 20px;
+    text-align: center;
+}
+#contacts ul {
+   list-style: none;
+  padding: 0;
+}
+
+#contacts li {
+    margin: 10px 0; 
+}
